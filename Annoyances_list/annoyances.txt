@@ -1,29 +1,29 @@
 !
 ! Title: [ MCS ] Begone Annoyances
 ! Description: A blocklist that will remove all annoyances from online browsing.
-! Version: 1.448
+! Version: 1.449
 ! Homepage: https://github.com/Melting-Core-Studios/Blocklists
 ! License: CC BY-SA 4.0
-! Last modified: 2026-09-11T18:11:39.661Z
+! Last modified: 2026-12-01T20:43:35.141Z
 !
-! Compiled by @adguard/hostlist-compiler v2.1.1
+! Compiled by @adguard/hostlist-compiler v2.1.0
 !
 ||cdn.pie.digital^
 ||*.pie.digital^
 /^.*pie.*cookie.*banner.*$/
 /^.*cdn\.pie\.digital.*$/
+||privacy.fcbcookies.cat^
+||static-cmp22.ciaopeople.it^
+||compliance.datacamp.com^
 ||mydatascript.bubbleup.com^
-||team.epccm19.com^
 ||cookies.truecaller.com^
 ||privacy.advancelocal.com^
-||cookie.boatadmin.com^
 ||cookies.prod.tekla.com^
 ||ucookie.com.tr^
 ||wix.consentik.com^
 ||cmp.springernature.com^
 ||api.consentjs.datagrail.io^
 ||consent.preference-center.com^
-||sp.api.no^
 ||cmp.bonniernews.se^
 ||cookies.nos.nl^
 ||podname.com^
@@ -45,14 +45,13 @@
 ||policy.cookiereports.com^
 ||cmp.quantcast.com^
 ||cmp.osano.com^
-||cookie.pearshealthcyber.com^
 ||delivery.consentmanager.net^
 ||privacy-center.org^
 ||mobile-data.onetrust.io^
 ||cmpworker.operationsports.com^
+||cmp.sklep.motogo.pl^
 ||dse-cookiebanner.ford.com^
-||cmp.dynamic.deka.de^
-||consent-manager.thenextweb.com^
+||cookies.travyk.nl^
 ||consent.bbcgoodfood.com^
 ||cmpv2.itworld.co.kr^
 ||cp.gutefrage.net^
@@ -69,6 +68,7 @@
 ||consent.t-mobile.cz^
 ||cdn.snigelweb.com^
 ||cmps.o2.cz^
+||cmpv2.techadvisor.fr^
 ||cmp.courrierinternational.com^
 ||privacy-sdk.talent-soft.com^
 ||consent.dropbox.com^
@@ -78,7 +78,6 @@
 ||gdpr.laxd.com^
 ||consent.finanzen.net^
 ||cookies.joneslanglasalle.co.jp^
-||cmp.acronymfinder.com^
 ||cmp.dmgmediaprivacy.co.uk^
 ||privacy.selbst.de^
 ||consent.prismamedia.com^
@@ -90,13 +89,13 @@
 ||sp.desmoinesregister.com^
 ||ttauri.livescience.com^
 ||pt.wisernotify.com^
+||campaign.denikn.cz^
 ||vote.sibnet.ru^
 ||smetrics.telegraph.co.uk^
+||app.notirabbit.com^
 ||push.brownbrothers.io^
-||push.testabcd.top^
 ||fontmenice.com^
-||townrdwarfer.com^
-||martabackrock.com^
+||connect.cdnsb.net^
 ||qepolax.com^
 ||my-pu.sh^
 ||puuush.me^
@@ -109,7 +108,6 @@
 ||nadajotum.com^
 ||vokayatus.com^
 ||us-pub.dengage.com^
-||push.ilovelanguages.com^
 ||goodvibesmatterforus.com^
 ||my1elitclub.com^
 ||pushdealer.com^
@@ -126,9 +124,6 @@
 ||lmy.de^
 ||mailer.i.bizml.ru^
 ||netmera-web.com^
-||news-back.com^
-||newscaffe.net^
-||notify.premium-news.me^
 ||notify.rocks^
 ||ofhappinyer.com^
 ||praght.tech^
@@ -138,7 +133,6 @@
 ||push.ueep.com^
 ||pushwelcome.com^
 ||special-offers.online^
-||swaptrap.live^
 ||tracker.wigzopush.com^
 ||webpush.ria.com^
 ||wp.24smi.org^
@@ -147,11 +141,11 @@
 ||bws0wvqt3k.ru^
 ||push.delivery.ethinking.de^
 ||gu7socdn.txxx.com^
-||wheelify-front.carecart.io^
+||subscribe-forms.beehiiv.com^
 ||paywall.forbes.ua^
 ||u939.colgate.com^
 ||engine.findaphd.com^
-||marketing.mgbayern.de^
+||ad.chatpad.jp^
 ||jobs.t3n.de^
 ||creatives-promo.telegraaf.nl^
 ||backgrounds.wetransfer.net^
@@ -175,21 +169,24 @@
 ||chatbot.lifecell.ua^
 ||widget.cloud-cdn.ru^
 ||partner-widget.vse-sdal.com^
+||widget.brambles.ai^
+||barry3.controld.com^
 ||omniqa.ru^
 ||support-widget.userlocal.jp^
 ||widget.solvemate.com^
+||fibot-widget.fibabanka.com.tr^
 ||livechat.oyunfor.com^
 ||chatbot.akbank.com^
 ||k-pilot.kariyer.net^
 ||hawk.laptopmag.com^
 ||script.marquiz.ru^
 ||widgets.jobbio.com^
--eucookie.
-||chat*-ce.chatdealer.jp^
+-cookie-message.js
+.cookiesPolicy.
+.EuCookieCompliance.
 ||widgets.*.webengage.com^
 -cdn.consentmanager.net^
 -cookie-law.js
--cookie-message.js
 -cookie-msg-bar.
 -cookie-notice.
 -cookieconsent-
@@ -200,9 +197,8 @@
 .cookienotice.
 .cookiepolicy.
 .cookiesdirective.
-.cookiesPolicy.
+.cookiesmessage.
 .divascookies-
-.EuCookieCompliance.
 @@||cookieconsent.insites.com^
 @@||al-aqsanews.com
 ||2znp09oa.com^
@@ -2613,6 +2609,7 @@
 ||consent.standardadmin.org^
 ||cookie-bar.conversionbear.com^
 ||cookie.consents.app^
+||cookie.pearshealthcyber.com^
 ||cookieapi.incomit.dk^
 ||cookieapi2.incomit.dk^
 ||cookiemanager.onm.de^
@@ -2658,6 +2655,7 @@
 ||cmp.telerama.fr^
 ||cmp.uniconsent.com^
 ||cmpv2.pcworld.com^
+||consent-manager.thenextweb.com^
 ||consent.23g.io^
 ||consent.canalboat.co.uk^
 ||consent.cmp.oath.com^
@@ -2680,7 +2678,6 @@
 ||gdpr.internetbrands.com^
 ||mms.cmpsky.com^
 ||privacy.claytonhomes.com^
-||privacy.fcbcookies.cat^
 ||privacypolicy.trgr.be^
 ||sm-sp.followfollow.com^
 ||sourcepoint-mms.aetv.com^
@@ -2714,6 +2711,7 @@
 ||cookies.tanke-guenstig.de^
 ||cp.staedte-info.net^
 ||fc.vodafone.de^
+||privacy.diepresse.com^
 ||up-cookiemon.wavecdn.net^
 ||cmp.histoire-et-civilisations.com^
 ||consentement.ouest-france.fr^
@@ -2723,6 +2721,7 @@
 ||privacy.heidi.news^
 ||privacy.letemps.ch^
 ||privacy.luxair.lu^
+||privacy.maison-travaux.fr^
 ||cookie-consent.etisalat.ae^
 ||cmp.vizus.cz^
 ||consent.triad.sk^
