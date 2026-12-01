@@ -47,7 +47,7 @@ def compile_one(output):
         for attempt in range(1, 3):
             candidate_output.unlink(missing_ok=True)
             try:
-                subprocess.run(["hostlist-compiler", "-c", str(candidate_config), "-o", str(candidate_output)], check=True, timeout=240)
+                subprocess.run(["hostlist-compiler", "-c", str(candidate_config), "-o", str(candidate_output)], check=True, timeout=900)
                 candidate = candidate_output.read_text(encoding="utf-8-sig")
                 lines = candidate.splitlines()
                 if f"! Version: {version}" not in lines:
