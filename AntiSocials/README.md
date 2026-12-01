@@ -8,4 +8,12 @@ Since this list uses freely available lists, and we want to provide full transpa
 - Fanboy: [fanboy-social.txt](https://easylist-downloads.adblockplus.org/fanboy-social.txt)
 
 ### ⚠️ WARNING ⚠️
-As always with our lists, it's important to note that these lists MAY break your browsing experience. This list is merely here to provide a full, dedicated list of several blocking lists that, combined into one, will provide a much more user-friendly experience when importing this into your content blocker. 
+As always with our lists, it's important to note that these lists MAY break your browsing experience. This list is merely here to provide a full, dedicated list of several blocking lists that, combined into one, will provide a much more user-friendly experience when importing this into your content blocker.
+
+### HaGeZi upstream subscriptions (GPL-3.0)
+
+Credit: [HaGeZi DNS Blocklists](https://github.com/hagezi/dns-blocklists). These are direct upstream subscriptions, not additional inputs to the MCS combined build pending license compatibility review. Select one size/intensity variant where applicable. See [integration notes](../HAGEZI.md).
+
+- [social.txt](https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/social.txt)
+
+Warning: this blocks access to entire social networks, not merely widgets.
