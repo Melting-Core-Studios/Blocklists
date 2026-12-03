@@ -1,0 +1,33 @@
+! Title: [ MCS ] DeviceTelemetry
+! License: CC BY-SA 4.0
+! Optional standalone DNS candidates; verify local traffic.
+
+! Expanded provider-specific candidates
+||events.data.microsoft.com^
+||telemetry.microsoft.com^
+||vortex.data.microsoft.com^
+||vortex-win.data.microsoft.com^
+||metrics.icloud.com^
+||metrics.apple.com^
+||metrics.mzstatic.com^
+||tracking.miui.com^
+||tracking.intl.miui.com^
+||data.mistat.xiaomi.com^
+||data.mistat.intl.xiaomi.com^
+||logservice.hicloud.com^
+||metrics.data.hicloud.com^
+||logservice1.hicloud.com^
+||logservice2.hicloud.com^
+||samsungacr.com^
+||acr0.samsungcloudsolution.com^
+||acr1.samsungcloudsolution.com^
+||acr2.samsungcloudsolution.com^
+||acr3.samsungcloudsolution.com^
+||ads.samsung.com^
+||ads.samsungads.com^
+||advertising.lgsmartad.com^
+||ad.lgappstv.com^
+||logs.roku.com^
+||ads.roku.com^
+||analytics.sonymobile.com^
+||metrics.plex.tv^

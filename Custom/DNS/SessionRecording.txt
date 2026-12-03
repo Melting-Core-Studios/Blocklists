@@ -1,0 +1,28 @@
+! Title: [ MCS ] SessionRecording
+! License: CC BY-SA 4.0
+! Optional standalone DNS candidates; verify local traffic.
+
+! Expanded provider-specific candidates
+||static.hotjar.com^
+||script.hotjar.com^
+||vars.hotjar.com^
+||in.hotjar.com^
+||insights.hotjar.com^
+||ws.hotjar.com^
+||rs.fullstory.com^
+||edge.fullstory.com^
+||rs1.fullstory.com^
+||cdn.mouseflow.com^
+||a.mouseflow.com^
+||cdn.luckyorange.com^
+||api.luckyorange.com^
+||rec.smartlook.com^
+||web-sdk.smartlook.com^
+||cdn.logrocket.io^
+||r.logrocket.io^
+||cdn.lr-ingest.io^
+||cdn.contentsquare.net^
+||c.contentsquare.net^
+||t.contentsquare.net^
+||cdn.inspectlet.com^
+||hn.inspectlet.com^

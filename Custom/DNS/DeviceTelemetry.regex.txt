@@ -1,0 +1,5 @@
+! Title: [ MCS ] DeviceTelemetry dynamic candidates
+! License: CC BY-SA 4.0
+! Optional; generated variants are hypotheses, not observed traffic.
+/^acr[0-9]+\.samsungcloudsolution\.com$/
+/^logservice[0-9]*\.hicloud\.com$/

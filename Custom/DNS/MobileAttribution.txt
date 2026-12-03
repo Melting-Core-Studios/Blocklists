@@ -1,0 +1,21 @@
+! Title: [ MCS ] MobileAttribution
+! License: CC BY-SA 4.0
+! Optional standalone DNS candidates; verify local traffic.
+
+! Expanded provider-specific candidates
+||app.adjust.com^
+||analytics.adjust.com^
+||view.adjust.com^
+||s2s.adjust.com^
+||app.appsflyer.com^
+||launches.appsflyer.com^
+||inapps.appsflyer.com^
+||events.appsflyer.com^
+||conversions.appsflyer.com^
+||events.branch.io^
+||control.kochava.com^
+||track.kochava.com^
+||sdk-api-v1.singular.net^
+||track.tenjin.com^
+||analytics.localytics.com^
+||in.appcenter.ms^
