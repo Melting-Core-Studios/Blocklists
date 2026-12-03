@@ -1,10 +1,10 @@
 !
 ! Title: [ MCS ] Begone Annoyances
 ! Description: A blocklist that will remove all annoyances from online browsing.
-! Version: 1.451
+! Version: 1.452
 ! Homepage: https://github.com/Melting-Core-Studios/Blocklists
 ! License: CC BY-SA 4.0
-! Last modified: 2026-12-02T16:54:03.142Z
+! Last modified: 2026-12-03T18:55:51.896Z
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
@@ -71,7 +71,6 @@
 ||consent.t-mobile.cz^
 ||cdn.snigelweb.com^
 ||cmps.o2.cz^
-||cmpv2.techadvisor.fr^
 ||cmp.courrierinternational.com^
 ||privacy-sdk.talent-soft.com^
 ||consent.dropbox.com^
@@ -106,7 +105,6 @@
 ||kuolkoola.com^
 ||puhyjyf.com^
 ||speraspace.com^
-||ziwelatum.com^
 ||dpns-notifications.com^
 ||nadajotum.com^
 ||vokayatus.com^
@@ -177,6 +175,7 @@
 ||omniqa.ru^
 ||support-widget.userlocal.jp^
 ||widget.solvemate.com^
+||aibot.gov.gr^
 ||fibot-widget.fibabanka.com.tr^
 ||livechat.oyunfor.com^
 ||chatbot.akbank.com^
