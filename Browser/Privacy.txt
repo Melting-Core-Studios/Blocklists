@@ -18,3 +18,25 @@ $removeparam=ttclid
 $removeparam=twclid
 $removeparam=mc_cid
 $removeparam=mc_eid
+
+! Additional tracking endpoints and identifiers
+||www.facebook.com/plugins/like.php^$third-party
+||www.facebook.com/plugins/share_button.php^$third-party
+||www.google-analytics.com/g/collect^
+||www.google-analytics.com/collect^
+||www.google.com/pagead/1p-conversion/^
+||www.google.com/pagead/1p-user-list/^
+||www.youtube.com/api/stats/qoe^$xmlhttprequest
+$removeparam=utm_id
+$removeparam=utm_source_platform
+$removeparam=utm_creative_format
+$removeparam=utm_marketing_tactic
+$removeparam=gbraid
+$removeparam=wbraid
+$removeparam=yclid
+$removeparam=igshid
+$removeparam=li_fat_id
+$removeparam=srsltid
+$removeparam=epik
+$removeparam=ScCid
+$removeparam=rdt_cid

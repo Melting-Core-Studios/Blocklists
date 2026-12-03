@@ -1,0 +1,32 @@
+! Title: [ MCS ] Custom Tracking
+! License: CC BY-SA 4.0
+! Standalone DNS filter; parent suffixes match descendants.
+! Candidate rules; validate against local traffic before production.
+||segment.io^
+||api.mixpanel.com^
+||api-js.mixpanel.com^
+||api-eu.mixpanel.com^
+||api.amplitude.com^
+||api2.amplitude.com^
+||api.eu.amplitude.com^
+||analytics.tiktok.com^
+||analytics.twitter.com^
+||analytics.pinterest.com^
+||analytics.snapchat.com^
+||bat.bing.com^
+||clarity.ms^
+||hotjar.io^
+||quantserve.com^
+||scorecardresearch.com^
+||chartbeat.net^
+||stats.wp.com^
+||pixel.wp.com^
+||analytics.yahoo.com^
+||metrics.icloud.com^
+||metrics.apple.com^
+||metrics.mzstatic.com^
+||app-measurement.com^
+||browser-intake-datadoghq.com^
+||browser-intake-datadoghq.eu^
+||bam.nr-data.net^
+||bam-cell.nr-data.net^

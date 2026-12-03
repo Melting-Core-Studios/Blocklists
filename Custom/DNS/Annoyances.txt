@@ -1,0 +1,5 @@
+! Title: [ MCS ] Custom Annoyances
+! License: CC BY-SA 4.0
+! Standalone DNS filter; parent suffixes match descendants.
+! Candidate rules; validate against local traffic before production.
+||cdn.pie.digital^

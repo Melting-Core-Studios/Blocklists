@@ -1,0 +1,8 @@
+! Title: [ MCS ] Tracking dynamic candidates
+! License: CC BY-SA 4.0
+! Opt-in DNS regex; engine and endpoint verification pending.
+/^(?:[a-z0-9-]+\.)*(?:api|api-js|api-eu|api-js-eu)\.mixpanel\.com$/
+/^(?:[a-z0-9-]+\.)*api[0-9]*\.(?:eu\.)?amplitude\.com$/
+/^browser-intake-[a-z0-9-]+\.datadoghq\.(?:com|eu)$/
+/^(?:bam|bam-cell)(?:-[a-z0-9-]+)?\.nr-data\.net$/
+/^firebaselogging(?:-pa)?\.googleapis\.com$/

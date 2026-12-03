@@ -1,0 +1,14 @@
+! Title: [ MCS ] Custom Social
+! License: CC BY-SA 4.0
+! Standalone DNS filter; parent suffixes match descendants.
+! Candidate rules; validate against local traffic before production.
+||connect.facebook.net^
+||pixel.facebook.com^
+||analytics.facebook.com^
+||analytics.tiktok.com^
+||analytics.twitter.com^
+||ads-twitter.com^
+||snap.licdn.com^
+||px.ads.linkedin.com^
+||ct.pinterest.com^
+||tr.snapchat.com^

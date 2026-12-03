@@ -1,0 +1,4 @@
+! Title: [ MCS ] Advertising dynamic candidates
+! License: CC BY-SA 4.0
+! Opt-in DNS regex; engine and endpoint verification pending.
+/^adservice\.google\.(?:[a-z]{2}|(?:co|com)\.[a-z]{2})$/

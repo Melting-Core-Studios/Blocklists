@@ -1,0 +1,5 @@
+! Title: [ MCS ] Social dynamic candidates
+! License: CC BY-SA 4.0
+! Opt-in DNS regex; engine and endpoint verification pending.
+/^(?:pixel|analytics)(?:-[a-z0-9-]+)?\.facebook\.com$/
+/^analytics(?:-[a-z0-9-]+)?\.tiktok\.com$/

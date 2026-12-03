@@ -1,0 +1,32 @@
+! Title: [ MCS ] Custom Advertising
+! License: CC BY-SA 4.0
+! Standalone DNS filter; parent suffixes match descendants.
+! Candidate rules; validate against local traffic before production.
+||doubleclick.net^
+||googlesyndication.com^
+||googleadservices.com^
+||adnxs.com^
+||adsrvr.org^
+||rubiconproject.com^
+||pubmatic.com^
+||openx.net^
+||criteo.com^
+||criteo.net^
+||casalemedia.com^
+||bidswitch.net^
+||smartadserver.com^
+||adform.net^
+||advertising.com^
+||yieldmo.com^
+||sharethrough.com^
+||triplelift.com^
+||lijit.com^
+||contextweb.com^
+||33across.com^
+||unityads.unity3d.com^
+||amazon-adsystem.com^
+||ads.yahoo.com^
+||ads-twitter.com^
+||ads.linkedin.com^
+||ads.pinterest.com^
+||ads.snapchat.com^
