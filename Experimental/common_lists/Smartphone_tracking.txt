@@ -3,9 +3,10 @@
 ! Author: Melting Core Studios
 ! Revision: 2026-12-03
 ! DNS hostname rules only; see CUSTOM-FILTERS.md.
-
+! Parent suffixes intentionally cover all descendant hosts.
 ||tracking.intl.miui.com^
-||data.mistat.xiaomi.com^
-||api.ad.intl.xiaomi.com^
 ||tracking.miui.com^
+||data.mistat.xiaomi.com^
 ||data.mistat.intl.xiaomi.com^
+||api.ad.intl.xiaomi.com^
+||api.ad.xiaomi.com^

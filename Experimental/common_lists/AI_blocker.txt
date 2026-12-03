@@ -3,7 +3,7 @@
 ! Author: Melting Core Studios
 ! Revision: 2026-12-03
 ! DNS hostname rules only; see CUSTOM-FILTERS.md.
-
+! Parent suffixes intentionally cover all descendant hosts.
 ||mon-va.byteoversea.com^
 ||maliva-mcs.byteoversea.com^
 ||monitor_browser.byteoversea.com^

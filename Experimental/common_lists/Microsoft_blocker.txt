@@ -3,16 +3,9 @@
 ! Author: Melting Core Studios
 ! Revision: 2026-12-03
 ! DNS hostname rules only; see CUSTOM-FILTERS.md.
-
+! Parent suffixes intentionally cover all descendant hosts.
 ||telemetry.microsoft.com^
 ||vortex.data.microsoft.com^
 ||vortex-win.data.microsoft.com^
-||watson.telemetry.microsoft.com^
-||sqm.telemetry.microsoft.com^
-||oca.telemetry.microsoft.com^
+||events.data.microsoft.com^
 ||telemetryservice.firstpartyapps.oaspapps.com^
-||browser.events.data.microsoft.com^
-||mobile.events.data.microsoft.com^
-||self.events.data.microsoft.com^
-||v10.events.data.microsoft.com^
-||v20.events.data.microsoft.com^

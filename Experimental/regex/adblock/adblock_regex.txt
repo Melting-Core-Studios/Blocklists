@@ -1,8 +1,6 @@
-! Title: [ MCS ] Retired unsafe generic regex rules
+! Title: [ MCS ] Scoped dynamic DNS patterns
 ! License: CC BY-SA 4.0
-! Author: Melting Core Studios
-! Revision: 2026-12-03
-! DNS hostname rules only; see CUSTOM-FILTERS.md.
-
-! Intentionally empty: generic substring matching caused false positives.
-! Use scoped hostname lists or Browser/Privacy.txt instead.
+! Experimental; AdGuard Home DNS regex candidates, not browser URL regex.
+! Patterns restricted to provider namespaces; see CUSTOM-FILTERS.md.
+/^adservice\.google\.(?:[a-z]{2}|(?:co|com)\.[a-z]{2})$/
+/^(?:[a-z0-9-]+\.)*ad(?:s|server|service)[0-9]*\.xiaomi\.com$/
