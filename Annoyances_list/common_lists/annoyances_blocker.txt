@@ -1,11 +1,7 @@
-! Title: [ MCS ] Annoying annoyances
-! Description: Those pesky annoyances that got past the mass list.
-! Version: V1.1.4110e
-! Homepage: https://meltingcorestudios.com/
+! Title: [ MCS ] annoyances_blocker
 ! License: CC BY-SA 4.0
 ! Author: Melting Core Studios
-! Warning: This list attempts to block bypasses used by trackers. This can be effective, but can also easily break websites. Use at your own risk. 
+! Revision: 2026-12-03
+! DNS hostname rules only; see CUSTOM-FILTERS.md.
 
-! Cookie declarations that got past the blocklists
 ||cdn.pie.digital^
-||*.pie.digital^

@@ -1,0 +1,28 @@
+! Title: [ MCS ] Web failsafe - AdGuard DNS
+! License: CC BY-SA 4.0
+! Author: Melting Core Studios
+! Revision: 2026-12-03
+! DNS hostname rules only; see CUSTOM-FILTERS.md.
+
+@@||api.returnyoutubedislike.com^
+@@||api.revanced.app^
+@@||api.sponsor.ajay.app^
+@@||caren.nl^
+@@||carenzorgt.nl^
+@@||mirror.sb.mchang.xyz^
+@@||releases.revanced.app^
+@@||returnyoutubedislike.com^
+@@||returnyoutubedislikeapi.com^
+@@||revanced.app^
+@@||sb.ltn.fi^
+@@||sb.minibomba.pro^
+@@||sponsor.ajay.app^
+@@||sponsorblock.2255.me^
+@@||sponsorblock.gleesh.net^
+@@||sponsorblock.hostux.net^
+@@||sponsorblock.kavin.rocks^
+@@||status.sponsor.ajay.app^
+@@||support.carenzorgt.nl^
+@@||web.sponsor.ajay.app^
+@@||www.caren.nl^
+@@||www.carenzorgt.nl^

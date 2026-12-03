@@ -1,0 +1,20 @@
+! Title: [ MCS ] Browser privacy
+! License: CC BY-SA 4.0
+! Browser content filters only; not DNS.
+||www.facebook.com/tr^$third-party
+||www.facebook.com/plugins/^$third-party
+||www.youtube.com/api/stats/watchtime^$xmlhttprequest
+||api.trae.ai/monitor_browser/collect/batch^$xmlhttprequest
+$removeparam=utm_source
+$removeparam=utm_medium
+$removeparam=utm_campaign
+$removeparam=utm_content
+$removeparam=utm_term
+$removeparam=fbclid
+$removeparam=gclid
+$removeparam=msclkid
+$removeparam=dclid
+$removeparam=ttclid
+$removeparam=twclid
+$removeparam=mc_cid
+$removeparam=mc_eid

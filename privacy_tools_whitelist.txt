@@ -1,21 +1,12 @@
-!
-! Title: [ MCS ] Whitelist Privacy Tools
-! Description: A blocklist that automatically updates every hour to include the latest developments
-! Version: 1.0010
-! Homepage: https://github.com/Melting-Core-Studios/Blocklists
+! Title: [ MCS ] Web failsafe - AdGuard Home
 ! License: CC BY-SA 4.0
-! Last modified: 2026-03-10T14:05:00.431Z
-!
-! Compiled by @adguard/hostlist-compiler v1.0.39
-!
-! SponsorBlock
-@@||sponsor.ajay.app^$important
-! Return YouTube Dislike
-@@||returnyoutubedislikeapi.com^$important
-! DeArrow
+! Author: Melting Core Studios
+! Revision: 2026-12-03
+! DNS hostname rules only; see CUSTOM-FILTERS.md.
+
 @@||dearrow.ajay.app^$important
-@@||sponsor.ajay.app^$important
-! Misc pages about above tools
-@@||wiki.sponsor.ajay.app^$important
-@@||status.sponsor.ajay.app^$important
 @@||returnyoutubedislike.com^$important
+@@||returnyoutubedislikeapi.com^$important
+@@||sponsor.ajay.app^$important
+@@||status.sponsor.ajay.app^$important
+@@||wiki.sponsor.ajay.app^$important

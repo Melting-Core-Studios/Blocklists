@@ -1,127 +1,28 @@
-! Title: [ MCS ] Fix the broken web
-! Description: A list meant to restore web apps / plugins that restore power to the people. 
-! Version: 0.2.7515d
+! Title: [ MCS ] Web failsafe - AdGuard Home
 ! License: CC BY-SA 4.0
 ! Author: Melting Core Studios
-! Warning: This list may break some functionality of AI tools. Use in a sandbox before definite use. 
+! Revision: 2026-12-03
+! DNS hostname rules only; see CUSTOM-FILTERS.md.
 
-! TOOL: SponsorBlock
-! Main domains
-@@||sponsor.ajay.app^$important
+@@||api.returnyoutubedislike.com^$important
+@@||api.revanced.app^$important
 @@||api.sponsor.ajay.app^$important
-@@||status.sponsor.ajay.app^$important
-@@||web.sponsor.ajay.app^$important
-
-! Mirror domains
-@@||sponsorblock.kavin.rocks^$important
-@@||sponsorblock.gleesh.net^$important
-@@||sponsorblock.2255.me^$important
-@@||sponsorblock.hostux.net^$important
-@@||sb.ltn.fi^$important
+@@||caren.nl^$important
+@@||carenzorgt.nl^$important
 @@||mirror.sb.mchang.xyz^$important
-@@||sb.minibomba.pro^$important
-
-! Endpoints
-@@||sponsor.ajay.app/api/skipSegments*$important
-@@||sponsor.ajay.app/api/userInfo*$important
-@@||sponsor.ajay.app/api/isUserVip*$important
-@@||sponsor.ajay.app/api/branding*$important
-@@||sponsor.ajay.app/database*$important
-
-! Regex
-@@/^https?:\/\/(?:api\.)?sponsor\.ajay\.app\/api\/.*/$important
-@@/^https?:\/\/sponsorblock\.(?:kavin\.rocks|gleesh\.net|2255\.me|hostux\.net)\/.*/$important
-@@/^https?:\/\/(?:sb\.ltn\.fi|mirror\.sb\.mchang\.xyz|sb\.minibomba\.pro)\/.*/$important
-
-! TOOL: Return YouTube Dislike (both web and Revanced)
-! Main domains
+@@||releases.revanced.app^$important
 @@||returnyoutubedislike.com^$important
 @@||returnyoutubedislikeapi.com^$important
-@@||api.returnyoutubedislike.com^$important
-
-! Specific endpoints
-@@||returnyoutubedislikeapi.com/votes*$important
-@@||returnyoutubedislikeapi.com/swagger/*$important
-@@||returnyoutubedislikeapi.com/Configs/*$important
-@@||returnyoutubedislikeapi.com/Diagnostics*$important
-
-! Regex
-@@/^https?:\/\/(?:api\.)?returnyoutubedislike(?:api)?\.com\/.*/$important
-@@/^https?:\/\/returnyoutubedislikeapi\.com\/(?:votes|swagger|Configs|Diagnostics).*/$important
-
-! Additional certificate related whitelists
-! Potential duplications, will be removed when fix works.
-@@||returnyoutubedislike.com^$important,document,network,stealth
-@@||api.returnyoutubedislike.com^$important,document,network,stealth
-@@||returnyoutubedislikeapi.com^$important,document,network,stealth
-@@||*.returnyoutubedislike.com^$important,document,network,stealth
-@@||*.api.returnyoutubedislike.com^$important,document,network,stealth
-@@||*.returnyoutubedislikeapi.com^$important,document,network,stealth
-@@||returnyoutubedislikeapi.com/votes*$important,document,network
-@@||returnyoutubedislikeapi.com/swagger/*$important,document,network
-@@||returnyoutubedislikeapi.com/Configs/*$important,document,network
-@@||returnyoutubedislikeapi.com/Diagnostics*$important,document,network
-@@||returnyoutubedislikeapi.com/api/*$important,document,network
-
-! TOOL: Revanced Manager and Patches
-! Main domains
-@@||api.revanced.app^$important
-@@||releases.revanced.app^$important
 @@||revanced.app^$important
-
-! Specific endpoints
-@@||api.revanced.app/announcements*$important
-@@||api.revanced.app/v4/announcements*$important
-@@||api.revanced.app/v4/about*$important
-@@||api.revanced.app/v4/patches*$important
-@@||api.revanced.app/v4/contributors*$important
-@@||releases.revanced.app/tools*$important
-@@||revanced.app/announcements*$important
-
-! Regex
-@@/^https?:\/\/api\.revanced\.app\/(?:announcements|v4\/.*)?.*/$important
-@@/^https?:\/\/releases\.revanced\.app\/(?:tools|patches|contributors|announcement).*/$important
-@@/^https?:\/\/revanced\.app\/announcements.*/$important
-
-! WEB APP: Carenzorgt
-! Special request for people in need of care in The Netherlands
-! Main domains
-@@||carenzorgt.nl^$important,document,network,stealth
-@@||www.carenzorgt.nl^$important,document,network,stealth
-@@||*.carenzorgt.nl^$important,document,network,stealth
-@@||caren.nl^$important,document,network,stealth
-@@||www.caren.nl^$important,document,network,stealth
-@@||*.caren.nl^$important,document,network,stealth
-@@||support.carenzorgt.nl^$important,document,network,stealth
-
-! Javascript and session managers
-@@||carenzorgt.nl/auth/*$important,document,network,stealth
-@@||carenzorgt.nl/api/*$important,document,network,stealth
-@@||carenzorgt.nl/landing/*$important,document,network,stealth
-@@||carenzorgt.nl/signup-wizard*$important,document,network,stealth
-@@||carenzorgt.nl/dashboard*$important,document,network,stealth
-
-! Other pages
-@@||carenzorgt.nl/care_pages/*$important,document,network,stealth
-@@||carenzorgt.nl/pages/*$important,document,network,stealth
-@@||carenzorgt.nl/app/*$important,document,network,stealth
-@@||carenzorgt.nl/connections/*$important,document,network,stealth
-@@||carenzorgt.nl/profiles/*$important,document,network,stealth
-@@||carenzorgt.nl/?*$important,document,network,stealth
-@@||carenzorgt.nl/?reditect=*$important,document,network,stealth
-
-! Login endpoints
-@@||carenzorgt.nl/auth/login*$important,document,network,stealth
-@@||carenzorgt.nl/auth/recoveries/*$important,document,network,stealth
-@@||carenzorgt.nl/reset_password*$important,document,network,stealth
-@@||carenzorgt.nl/signup-wizard*$important,document,network,stealth
-@@||carenzorgt.nl/landing/#welcome/login*$important,document,network,stealth
-
-! Two-factor restore
-@@||carenzorgt.nl/api/sms*$important,network,stealth
-@@||carenzorgt.nl/api/auth*$important,network,stealth
-@@||carenzorgt.nl/auth/sessions*$important,network,stealth
-
-! Broadest unblocking
-@@||*.carenzorgt.*$important^
-
+@@||sb.ltn.fi^$important
+@@||sb.minibomba.pro^$important
+@@||sponsor.ajay.app^$important
+@@||sponsorblock.2255.me^$important
+@@||sponsorblock.gleesh.net^$important
+@@||sponsorblock.hostux.net^$important
+@@||sponsorblock.kavin.rocks^$important
+@@||status.sponsor.ajay.app^$important
+@@||support.carenzorgt.nl^$important
+@@||web.sponsor.ajay.app^$important
+@@||www.caren.nl^$important
+@@||www.carenzorgt.nl^$important
